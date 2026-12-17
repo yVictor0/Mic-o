@@ -6,3 +6,4 @@ dist/
 *.apk
 *.log
 package-lock.json
+.env
