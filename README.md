@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/mic_o/assets/icons/mic-o.png" width="128" alt="mic.o">
+  <img src="desktop/src/mic_o/assets/icons/mic-o.png" width="128" alt="mic.o">
 </p>
 
 <h1 align="center">mic.o</h1>
