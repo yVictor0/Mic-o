@@ -123,5 +123,3 @@ python -m mic_o
 ```
 
 ## Licença
-
-MIT
