@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+android/
+ios/
+dist/
+*.apk
+*.log
+package-lock.json
+.env
